@@ -1,0 +1,76 @@
+.page {
+  padding: 16px 0;
+}
+
+.pageTitle {
+  margin: 0 0 4px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.pageMeta {
+  margin: 0 0 20px;
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px 16px;
+  padding: 12px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 8px;
+  background: var(--card-bg);
+}
+
+.itemTitle {
+  font-size: 0.875rem;
+  color: var(--text);
+}
+
+.itemTitle:hover {
+  color: var(--link);
+}
+
+.itemMeta {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.itemNote {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  border-left: 2px solid var(--border);
+  padding-left: 8px;
+}
+
+.deleteBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+}
+
+.deleteBtn:hover {
+  color: var(--link);
+  text-decoration: underline;
+}
+
+.empty {
+  padding: 32px 0;
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}

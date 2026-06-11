@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://你的后端.railway.app/api/:path*"
+    }
+  ]
+}

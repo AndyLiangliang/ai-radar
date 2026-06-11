@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+
+# 课程资料（仅本地参考，不上传 GitHub）
+21天Vibe Coding实战打卡教程：从零打造属于你的【今日热搜】 副本.md

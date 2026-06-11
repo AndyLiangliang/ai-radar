@@ -1,0 +1,142 @@
+.layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 16px 24px;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 12px 20px;
+  padding: 14px 16px;
+  max-width: 1280px;
+  margin: 0 auto;
+  border-bottom: 1px solid var(--border);
+}
+
+.brand {
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.nav {
+  display: flex;
+  gap: 16px;
+  font-size: 0.875rem;
+}
+
+.navLink {
+  color: var(--text-muted);
+}
+
+.navLink:hover,
+.navActive {
+  color: var(--text);
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.statusTags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.statusTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.statusTag:not(:first-child)::before {
+  content: '·';
+  color: var(--rank);
+  margin-right: 2px;
+}
+
+.statusWarn {
+  color: var(--color-hn);
+}
+
+.refreshBtn {
+  background: none;
+  border: none;
+  padding: 2px 0;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+
+.refreshBtn:hover {
+  color: var(--link);
+  text-decoration: underline;
+}
+
+.feedError {
+  margin: 12px 0 0;
+  padding: 12px 14px;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  border: 1px dashed var(--border);
+  text-align: left;
+}
+
+.footer {
+  padding: 14px 16px 22px;
+  max-width: 1280px;
+  margin: 0 auto;
+  border-top: 1px solid var(--border);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  line-height: 1.55;
+}
+
+.footerLine {
+  margin: 0 0 6px;
+}
+
+.footerLine:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  .header {
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto auto;
+  }
+
+  .brand {
+    grid-column: 1;
+  }
+
+  .status {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .nav {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+}
